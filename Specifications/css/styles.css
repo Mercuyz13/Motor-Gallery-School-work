@@ -1,0 +1,150 @@
+@font-face {
+    font-family: "Raceline";
+    src: url(../../Raceline\ Demo.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raceline";
+}
+
+body {
+    background-color: #0e0e0e;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Raceline";
+    color: #fff;
+    font-weight: 100;
+}
+
+p, li, a {
+    font-family: Helvetica;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.4s;
+}
+
+li {
+    list-style: none;
+}
+
+/* HEADER */
+#header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid #a3a3a3;
+}
+
+#main-title {
+    display: flex;
+    font-size: 25px;
+    margin: 20px;
+    gap: 20px;
+    align-items: center;
+}
+
+#header-container img {
+    height: 100px;
+    width: auto;
+}
+
+/* NAVBAR */
+#navbar-items {
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+#navbar-items a:hover {
+    color: #b6b6b6;
+}
+
+/* SPECIFICATIONS */
+#main-container h1 {
+    text-align: center;
+    font-size: 70px;
+    margin: 80px 0;
+}
+
+.specification-box {
+    display: flex;
+    max-width: 1600px;
+    gap: 150px;
+    margin: 0 auto;
+    margin-bottom: 130px;
+}
+
+.specification-box article {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.specification-box a {
+    text-align: center;
+}
+
+.specification-box img {
+    width: 70%;
+    margin-bottom: 70px;
+}
+
+.specification-box #motor {
+    width: 48%;
+    margin-bottom: 30px;
+}
+
+.specification-box #chassis {
+    width: 80%;
+}
+
+.specification-box h3 {
+    font-size: 80px;
+}
+
+.specification-box a img,
+.specification-box a h3 {
+    transition: 0.4s;
+}
+
+.specification-box a img:hover {
+    transform: scale(1.1);
+}
+
+.specification-box a h3:hover {
+    color: #6af758;
+}
+
+@media (max-width: 1440px) {
+    .specification-box {
+        gap: 30px;
+    }
+
+    .specification-box h3 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width:1024px) {
+    .specification-box {
+        gap: 10px;
+    }
+
+    .specification-box h3 {
+        font-size: 50px;
+    }
+}

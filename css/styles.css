@@ -1,0 +1,299 @@
+@font-face {
+    font-family: "Raceline";
+    src: url(../../Raceline\ Demo.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raceline";
+}
+
+body {
+    background-color: #0e0e0e;
+    padding-bottom: 200px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Raceline";
+    color: #fff;
+    font-weight: 100;
+}
+
+p, li, a {
+    font-family: Helvetica;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.4s;
+}
+
+li {
+    list-style: none;
+}
+
+/* HEADER */
+#header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid #a3a3a3;
+}
+
+#main-title {
+    display: flex;
+    font-size: 25px;
+    margin: 20px;
+    gap: 20px;
+    align-items: center;
+}
+
+#header-container img {
+    height: 100px;
+    width: auto;
+}
+
+/* NAVBAR */
+#navbar-items {
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+#navbar-items a:hover {
+    color: #b6b6b6;
+}
+
+/* Main feature */
+#main-feature {
+    max-width: 2800px;
+    border-bottom: 1px solid #a3a3a3;
+}
+
+#main-feature img {
+    width: 100%;
+    height: 700px;
+}
+
+/* MAIN INFORMATION */
+#main-information {
+    margin: 70px 30px 30px 30px;
+}
+
+#main-information h2 {
+    font-size: 50px;
+    padding-bottom: 15px;
+}
+
+#main-information p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* SPECIFICATIONS */
+#specifications {
+    margin: 120px 30px 30px 30px;
+}
+
+#specifications h2 {
+    font-size: 50px;
+    margin-bottom: 70px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+#specifications a h2:hover {
+    color: #b6b6b6;
+}
+
+#specifications-box {
+    display: flex;
+    max-width: 1600px;
+    margin: 0 auto;
+    gap: 150px;
+    margin-bottom: 70px;
+}
+
+#specifications-box article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 17px;
+}
+
+#specifications-box article h3 {
+    font-size: 80px;
+    margin-bottom: 7px;
+}
+
+#specifications-box article p {
+    font-size: 16px;
+}
+
+.specification-text {
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.specification-img {
+    padding-top: 50px;
+}
+
+
+.specification-img img {
+    transition: 0.4s;
+}
+
+.specification-img img:hover {
+    transform: scale(1.1);
+}
+
+#specifications-box #motor,
+#specifications-box #suspensao {
+    width: 60%;
+}
+
+#specifications-box #suspensao {
+    margin-bottom: 65px;
+}
+
+#specifications-box #chassis {
+    width: 80%;
+    margin-bottom: 51px;
+}
+
+/* BUTTON SEE MORE */
+#vermais-btn {
+    width: 250px;
+    text-align: center;
+    background-color: #06c746;
+    margin: 0 auto;
+    border-radius: 15px;
+    font-size: 20px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+#vermais-btn h4 {
+    padding: 20px 15px;
+    font-family: Helvetica;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+#vermais-btn:hover {
+    background-color: #05a83b;
+    transform: scale(1.05);
+}
+
+/* DONT CLICK BUTTON */
+#dontclick-btn {
+    background-color: #0f0f0fda;
+    width: 250px;
+    text-align: center;
+    border-radius: 15px;
+    margin: 500px auto 0px;
+    cursor: pointer;
+}
+
+#dontclick-btn h4 {
+    padding: 20px 15px;
+    color: #141414c5;
+    font-family: Helvetica;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+@media (max-width: 1440px) {
+    #specifications-box {
+        gap: 50px;
+    }
+}
+
+@media (max-width:1024px) {
+    #main-feature img{
+        height: 500px;
+    }
+
+    #specifications-box {
+        display: block;
+    }
+}
+
+@media (max-width:425px) {
+    #specifications-box article h3 {
+        font-size: 60px;
+    }
+
+    #main-feature img{
+        height: 300px;
+    }
+
+    #header-container img {
+        display: none;
+    }
+
+    #header-container h1 {
+        padding: 20px 0;
+    }
+}
+
+@media (max-width: 375px) {
+    #main-title h1 {
+        font-size: 45px;
+        text-align: center;
+    }
+
+    #main-feature img {
+        height: 250px;
+    }
+
+    #specifications h2 {
+        font-size: 45px;
+    }
+
+    #specifications-box #chassis {
+        width: 90%;
+    }
+
+    #specifications-box #suspensao,
+    #specifications-box #motor {
+        width: 80%;
+    }
+}
+
+@media (max-width:320px) {
+    #specifications h2 {
+        font-size: 37px;
+    }
+
+    #specifications-box article h3 {
+        font-size: 50px;
+    }
+
+    #specifications-box #chassis {
+        width: 100%;
+    }
+
+    #specifications-box #suspensao,
+    #specifications-box #motor {
+        width: 90%;
+    }
+
+    #navbar-items {
+        font-size: 15px;
+    }
+
+    #main-title h1 {
+        font-size: 38px;
+    }
+}
